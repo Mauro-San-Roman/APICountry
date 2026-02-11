@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Atlas Mundial</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+
+    <header class="bg-dark text-white py-5 mb-4 shadow">
+        <div class="container text-center">
+            <div class="mb-3">
+                <img src="./img/mundo.png" alt="Icono Mundo" width="60px" class="img-fluid">
+            </div>
+            <h1 class="display-4 fw-bold">Mi Atlas Mundial</h1>
+            <p class="lead text-bold">Explora países, capitales y culturas de todo el mundo</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="row g-4 mb-5 align-items-center">
+            
+            <div class="col-12 col-lg-5">
+                <div class="input-group input-group-lg shadow-sm">
+                    <span class="input-group-text bg-white border-end-0">
+                        <i class="bi bi-search text-muted"></i>
+                    </span>
+                    <input type="text" id="buscador" class="form-control border-start-0" placeholder="Busca por país o capital..." aria-label="Buscar país">
+                    <button class="btn btn-primary px-4" type="button" onclick="buscarPais()">Buscar</button>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-7 d-flex justify-content-lg-end justify-content-center">
+                <div class="btn-group shadow-sm flex-wrap" role="group" id="region-filters">
+                    <button type="button" onclick="filtroPorPais(this)" class="btn btn-outline-primary active" data-region="all">Todos</button>
+                    <button type="button" onclick="filtroPorPais(this)" class="btn btn-outline-primary" data-region="Africa">África</button>
+                    <button type="button" onclick="filtroPorPais(this)" class="btn btn-outline-primary" data-region="Americas">América</button>
+                    <button type="button" onclick="filtroPorPais(this)" class="btn btn-outline-primary" data-region="Asia">Asia</button>
+                    <button type="button" onclick="filtroPorPais(this)" class="btn btn-outline-primary" data-region="Europe">Europa</button>
+                    <button type="button" onclick="filtroPorPais(this)" class="btn btn-outline-primary" data-region="Oceania">Oceanía</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="contenedorPaises" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-4 g-4 mb-5">
+            <div class="col-12 text-center py-5">
+                <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;">
+                    <span class="visually-hidden">Cargando datos...</span>
+                </div>
+                <p class="mt-2 text-muted">Obteniendo información del mundo...</p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-white border-top py-4 mt-auto">
+        <div class="container text-center text-muted small">
+            <p>&copy; 2026 Mauro San Roman Martinez</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    
+    <script src="./app.js"></script>
+
+</body>
+</html>

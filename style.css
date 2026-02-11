@@ -1,0 +1,27 @@
+.card-img-top {
+    height: 160px;
+    object-fit: cover;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.country-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    border: none;
+}
+
+.country-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+header {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    background-size: cover;
+}
+
+.badge-lang {
+    font-size: 0.75rem;
+    background-color: #e9ecef;
+    color: #495057;
+    margin-right: 5px;
+}
